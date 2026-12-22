@@ -12,7 +12,7 @@ An online retailer sees higher yearly sales but does not trust its order data. I
 
 | Question | Finding | Suggested action |
 |---|---|---|
-| Is revenue really growing? | Up 3.6% in 2025, but **down 7.9% in the second half** | Review customer acquisition and holiday demand |
+| Is revenue really growing? | **Down 7.9% in the second half** of 2025. The full year is up 3.6%, but that small gain is [sensitive to repaired data](#limitations) | Review customer acquisition and holiday demand |
 | Which category earns the profit? | Apparel earns **28% of profit from 20% of revenue**; Electronics has 41% of revenue at a 19% margin | Promote Apparel and Beauty, and reduce Apparel returns (14.5%) |
 | Do discounts pay? | Above 20% off, margin falls **from 33% to 1%** with no rise in units per order | Limit deep discounts and A/B test them |
 | Which channels bring loyal customers? | After 180 days, **64% of Referral** customers still buy, against **9% of Paid Social** | Compare lifetime value with the cost of each channel |
@@ -62,6 +62,7 @@ The scripts save their CSV files in `data/`. The same seed always gives the same
 
 ## Limitations
 
+- The 3.6% growth for 2025 depends on repaired data. Leaving out the 776 orders with a repaired or estimated value turns it into a 0.5% fall. The second-half decline holds either way (7.9%, or 8.6% without those orders). Here the repaired figures match the known true values, but with real data that check would not be possible.
 - Profit leaves out marketing, staff and payment fees, and assumes that returned goods go back into stock at full value.
 - The history starts in January 2024, so the earliest cohorts include people who had bought before.
 - "Churned" means no order for more than 90 days. About 95% of repeat orders in this data arrive within 92 days.
